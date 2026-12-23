@@ -47,7 +47,7 @@
     <h2 id="baixar">Baixar para Android</h2>
     <!-- A versão escrita aqui vale sem a API do GitHub (sem rede para ela, ou o limite de 60 pedidos por hora
          esgotado num IP compartilhado); o publicar.sh do repositório privado a troca a cada versão. -->
-    <a class="botao" id="baixar-apk" href="https://github.com/dsgoficial/ebgeo_campo-app/releases/download/v0.1.23/ebgeo-campo-0.1.23.apk">Baixar o EBGeo Terreno <span data-versao>0.1.23</span></a>
+    <a class="botao" id="baixar-apk" href="https://github.com/dsgoficial/ebgeo_terreno-app/releases/download/v0.1.23/ebgeo-campo-0.1.23.apk">Baixar o EBGeo Terreno <span data-versao>0.1.23</span></a>
     <p class="suave" id="versao">Versão <span data-versao>0.1.23</span>, de <span data-data>23/12/2026</span>.</p>
   </section>
 
@@ -78,13 +78,13 @@
 
   <section class="cartao" aria-labelledby="versoes">
     <h2 id="versoes">Versões</h2>
-    <p class="suave" id="sem-versoes">A lista das versões está em <a href="https://github.com/dsgoficial/ebgeo_campo-app/releases">github.com/dsgoficial/ebgeo_campo-app/releases</a>.</p>
+    <p class="suave" id="sem-versoes">A lista das versões está em <a href="https://github.com/dsgoficial/ebgeo_terreno-app/releases">github.com/dsgoficial/ebgeo_terreno-app/releases</a>.</p>
     <ul id="lista-versoes" hidden></ul>
   </section>
 
   <section class="cartao" aria-labelledby="conferir">
     <h2 id="conferir">Só baixe por esta página</h2>
-    <p>O endereço oficial é <code>https://dsgoficial.github.io/ebgeo_campo-app/</code>. Um app baixado de outro lugar não entra no EBGeo, mas pode pedir a sua senha numa tela falsa. A impressão digital (SHA-256) do certificado que assina o app é:</p>
+    <p>O endereço oficial é <code>https://dsgoficial.github.io/ebgeo_terreno-app/</code>. Um app baixado de outro lugar não entra no EBGeo, mas pode pedir a sua senha numa tela falsa. A impressão digital (SHA-256) do certificado que assina o app é:</p>
     <code class="digital">e3456ac79f3a4fc4b30ef3bd23940d43086d671750978bc940559b63845daf0a</code>
   </section>
 
@@ -94,7 +94,7 @@
   // As versões publicadas, pela API pública do GitHub (a mais nova primeiro); sem rede, ficam os textos acima.
   const dataBr = (iso) => new Date(iso).toLocaleDateString('pt-BR');
   const semV = (tag) => tag.replace(/^v/, '');
-  fetch('https://api.github.com/repos/dsgoficial/ebgeo_campo-app/releases?per_page=10')
+  fetch('https://api.github.com/repos/dsgoficial/ebgeo_terreno-app/releases?per_page=10')
     .then((r) => (r.ok ? r.json() : null))
     .then((versoes) => {
       const publicadas = (versoes ?? []).filter((v) => !v.draft && !v.prerelease && v.tag_name);

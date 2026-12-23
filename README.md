@@ -1,6 +1,6 @@
 # EBGeo Terreno: o app para baixar
 
-Este repositório só publica o app Android EBGeo Terreno, que até a 0.1.18 se chamava EBGeo Campo: as versões em [Releases](https://github.com/dsgoficial/ebgeo_campo-app/releases) e a página de download em https://dsgoficial.github.io/ebgeo_campo-app/ (GitHub Pages, desta pasta). O código é do repositório privado 1cgeo/ebgeo_campo, e a publicação segue `ferramentas/publicar/` de lá. O nome novo é só o que se vê: o endereço dos repositórios, o identificador `br.mil.eb.ebgeocampo` e o nome do arquivo ficaram, para o link antigo valer e o Android atualizar por cima.
+Este repositório só publica o app Android EBGeo Terreno, que até a 0.1.18 se chamava EBGeo Campo: as versões em [Releases](https://github.com/dsgoficial/ebgeo_terreno-app/releases) e a página de download em https://dsgoficial.github.io/ebgeo_terreno-app/ (GitHub Pages, desta pasta). O código é do repositório privado 1cgeo/ebgeo_terreno, e a publicação segue `ferramentas/publicar/` de lá. O identificador `br.mil.eb.ebgeocampo` e o nome do arquivo ficaram, para o Android atualizar por cima. O repositório se chamava `ebgeo_campo-app` até 2026-12-23. Não crie outro com esse nome: o app instalado baixa a versão nova pelo endereço antigo, que o GitHub redireciona enquanto o nome estiver livre.
 
 ## Versões
 
