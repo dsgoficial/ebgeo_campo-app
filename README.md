@@ -1,12 +1,12 @@
-# EBGeo Campo: o app para baixar
+# EBGeo Terreno: o app para baixar
 
-Este repositório só publica o app Android do EBGeo Campo: as versões em [Releases](https://github.com/dsgoficial/ebgeo_campo-app/releases) e a página de download em https://dsgoficial.github.io/ebgeo_campo-app/ (GitHub Pages, desta pasta). O código é do repositório privado 1cgeo/ebgeo_campo, e a publicação segue `ferramentas/publicar/` de lá.
+Este repositório só publica o app Android EBGeo Terreno, que até a 0.1.18 se chamava EBGeo Campo: as versões em [Releases](https://github.com/dsgoficial/ebgeo_campo-app/releases) e a página de download em https://dsgoficial.github.io/ebgeo_campo-app/ (GitHub Pages, desta pasta). O código é do repositório privado 1cgeo/ebgeo_campo, e a publicação segue `ferramentas/publicar/` de lá. O nome novo é só o que se vê: o endereço dos repositórios, o identificador `br.mil.eb.ebgeocampo` e o nome do arquivo ficaram, para o link antigo valer e o Android atualizar por cima.
 
 ## Versões
 
 - A versão segue `MAIOR.MENOR.CORREÇÃO`, e o release se chama `v` mais ela (`v0.2.0`). A mesma versão está no app (`VERSAO_APP`, que ele mostra e manda ao EBGeo) e no `versionName` do Android; o `versionCode` só cresce, e o Android recusa instalar por cima um número menor.
 - Cada release traz o mesmo APK com dois nomes: `ebgeo-campo.apk`, sempre igual, para o link fixo `releases/latest/download/ebgeo-campo.apk`, e `ebgeo-campo-<versão>.apk`, que o botão da página baixa, para o celular não confundir o download novo com o velho (desde a 0.1.5). As notas trazem o que mudou, numa linha por item, e no fim o SHA-256 do APK e o do certificado que o assina. A página lista as dez últimas versões com as notas.
-- Versão publicada não se apaga nem se troca: o conserto sai como versão nova. Quando a velha tiver de parar, o EBGeo sobe `CAMPO_VERSAO_MINIMA_APP`, e o app abaixo dela recebe "atualize o app" com o endereço desta página.
+- Versão publicada não se apaga nem se troca: o conserto sai como versão nova. Quando a velha tiver de parar, o administrador sobe a versão mínima na aba Sistema do EBGeo, e o app abaixo dela recebe "atualize o app" com o endereço desta página.
 
 ## O certificado
 

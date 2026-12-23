@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>EBGeo Campo</title>
-<meta name="description" content="Baixe o app EBGeo Campo para Android: relatos do terreno e posição no mapa do EBGeo.">
+<title>EBGeo Terreno</title>
+<meta name="description" content="Baixe o app EBGeo Terreno para Android: o mapa e o terreno no celular, e relatos e posição no mapa do EBGeo.">
 <link rel="icon" href="./logo_ebgeo.webp">
 <style>
   :root { --fundo: #111827; --superficie: #1f2937; --borda: #374151; --texto: #f3f4f6; --suave: #9ca3af; --primario: #15803d; --destaque: #4ade80; }
@@ -36,18 +36,18 @@
   <header>
     <img src="./logo_ebgeo.webp" alt="" width="64" height="64">
     <div>
-      <h1>EBGeo <span>Campo</span></h1>
-      <p class="suave">Relatos do terreno e posição no mapa do EBGeo</p>
+      <h1>EBGeo <span>Terreno</span></h1>
+      <p class="suave">O terreno no celular, e os seus relatos no mapa do EBGeo</p>
     </div>
   </header>
 
-  <p>O app manda do terreno, para um mapa do EBGeo, a sua posição e eventos com foto e comentário, e mostra os eventos desse mapa. Entre com a sua conta do EBGeo; o mapa precisa estar compartilhado com você no nível Edição.</p>
+  <p>O app manda do terreno, para um mapa do EBGeo, a sua posição, eventos com foto e comentário e formulários de coleta, e mostra os eventos desse mapa. Com o pacote da área no celular, ele também mostra e analisa o terreno sem rede. Entre com a sua conta do EBGeo; o mapa precisa estar compartilhado com você no nível Edição.</p>
 
   <section class="cartao baixar" aria-labelledby="baixar">
     <h2 id="baixar">Baixar para Android</h2>
     <!-- A versão escrita aqui vale sem a API do GitHub (sem rede para ela, ou o limite de 60 pedidos por hora
          esgotado num IP compartilhado); o publicar.sh do repositório privado a troca a cada versão. -->
-    <a class="botao" id="baixar-apk" href="https://github.com/dsgoficial/ebgeo_campo-app/releases/download/v0.1.23/ebgeo-campo-0.1.23.apk">Baixar o EBGeo Campo <span data-versao>0.1.23</span></a>
+    <a class="botao" id="baixar-apk" href="https://github.com/dsgoficial/ebgeo_campo-app/releases/download/v0.1.23/ebgeo-campo-0.1.23.apk">Baixar o EBGeo Terreno <span data-versao>0.1.23</span></a>
     <p class="suave" id="versao">Versão <span data-versao>0.1.23</span>, de <span data-data>23/12/2026</span>.</p>
   </section>
 
@@ -56,7 +56,7 @@
     <ol>
       <li>Baixe o arquivo pelo botão acima, no próprio celular.</li>
       <li>Abra o arquivo baixado. O Android pede para permitir que o navegador instale apps: permita, e depois desligue de novo em Configurações, se quiser.</li>
-      <li>Abra o EBGeo Campo e entre com a sua conta do EBGeo.</li>
+      <li>Abra o EBGeo Terreno e entre com a sua conta do EBGeo.</li>
     </ol>
   </section>
 
@@ -72,7 +72,8 @@
 
   <section class="cartao" aria-labelledby="atualizar">
     <h2 id="atualizar">Atualizar</h2>
-    <p>Quando o EBGeo pedir uma versão nova, baixe de novo por esta página e instale por cima: os seus relatos na fila não se perdem. O arquivo leva a versão no nome, como <code>ebgeo-campo-<span data-versao>0.1.23</span>.apk</code>: abra o da versão nova, e confira a versão em Ajustes, na engrenagem do app. O Android só aceita a atualização assinada pela mesma chave do app que já está no celular.</p>
+    <p style="margin-bottom:10px">O EBGeo Terreno é o novo nome do EBGeo Campo. Quem tem o EBGeo Campo instala por cima, sem desinstalar.</p>
+    <p>Quando o EBGeo pedir uma versão nova, mande antes o que estiver pendente, baixe de novo por esta página e instale por cima. O arquivo leva a versão no nome, como <code>ebgeo-campo-<span data-versao>0.1.23</span>.apk</code>: abra o da versão nova, e confira a versão em Ajustes, na engrenagem do app. O Android só aceita a atualização assinada pela mesma chave do app que já está no celular.</p>
   </section>
 
   <section class="cartao" aria-labelledby="versoes">
@@ -100,7 +101,7 @@
       // Sem versão publicada, o botão levaria a uma página de erro do GitHub: some, e o texto diz por quê.
       if (publicadas.length === 0) {
         document.getElementById('baixar-apk').style.display = 'none';
-        document.getElementById('versao').textContent = 'Ainda não há versão publicada. A primeira sai quando o EBGeo Campo entrar em operação no EBGeo.';
+        document.getElementById('versao').textContent = 'Ainda não há versão publicada. A primeira sai quando o EBGeo Terreno entrar em operação no EBGeo.';
         return;
       }
       const nova = publicadas[0];
@@ -111,7 +112,7 @@
       if (comVersao) {
         const botao = document.getElementById('baixar-apk');
         botao.href = comVersao.browser_download_url;
-        botao.textContent = `Baixar o EBGeo Campo ${semV(nova.tag_name)}`;
+        botao.textContent = `Baixar o EBGeo Terreno ${semV(nova.tag_name)}`;
       }
       const lista = document.getElementById('lista-versoes');
       for (const v of publicadas) {
